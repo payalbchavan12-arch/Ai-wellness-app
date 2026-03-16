@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Your CSS -->
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2><i class="fa-solid fa-heart-pulse"></i> Wellness AI</h2>
+
+<a href="/dashboard"><i class="fa-solid fa-house"></i> Dashboard</a>
+
+<a href="/mood"><i class="fa-solid fa-face-smile"></i> Mood Tracker</a>
+
+<a href="/habits"><i class="fa-solid fa-check-circle"></i> Habit Tracker</a>
+
+<a href="/chat"><i class="fa-solid fa-robot"></i> AI Chat</a>
+
+<a href="/meditation"><i class="fa-solid fa-spa"></i> Meditation</a>
+
+<a href="/analytics"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+
+</div>
+
+<div class="main">
+
+<h1>Welcome {{name}}</h1>
+
+<p>Your personal wellness dashboard.</p>
+
+<div class="cards">
+
+<div class="card">
+<i class="fa-solid fa-face-smile"></i><br><br>
+Track your daily mood
+</div>
+
+<div class="card">
+<i class="fa-solid fa-check"></i><br><br>
+Build healthy habits
+</div>
+
+<div class="card">
+<i class="fa-solid fa-robot"></i><br><br>
+Chat with AI assistant
+</div>
+
+<div class="card">
+<i class="fa-solid fa-spa"></i><br><br>
+Relax with meditation
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
